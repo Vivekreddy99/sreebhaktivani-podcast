@@ -1,0 +1,176 @@
+{
+  "title": "SreeBhaktiVani",
+  "description": "Shiva Puranam Telugu devotional narration. Original stories of Lord Shiva told in authentic Telugu. New episodes regularly.",
+  "author": "SreeBhaktiVani",
+  "owner_email": "earlybrightyoutube@gmail.com",
+  "language": "te",
+  "category": "Religion & Spirituality",
+  "explicit": "false",
+  "base_url": "https://vivekreddy99.github.io/sreebhaktivani-podcast",
+  "link": "https://vivekreddy99.github.io/sreebhaktivani-podcast",
+  "cover": "art/cover.jpg",
+  "episodes": [
+    {
+      "num": "001",
+      "title": "001-infinite-pillar",
+      "description": "SreeBhaktiVani Shiva Puranam Telugu devotional narration. Episode 001.",
+      "file": "episodes/001-infinite-pillar.mp3",
+      "duration": 671.256,
+      "bytes": 8055508,
+      "pubDate": "2026-08-01"
+    },
+    {
+      "num": "002",
+      "title": "002-daksha-yajna",
+      "description": "SreeBhaktiVani Shiva Puranam Telugu devotional narration. Episode 002.",
+      "file": "episodes/002-daksha-yajna.mp3",
+      "duration": 621.984,
+      "bytes": 7464244,
+      "pubDate": "2026-08-02"
+    },
+    {
+      "num": "003",
+      "title": "003-parvati-tapas",
+      "description": "SreeBhaktiVani Shiva Puranam Telugu devotional narration. Episode 003.",
+      "file": "episodes/003-parvati-tapas.mp3",
+      "duration": 593.088,
+      "bytes": 7117492,
+      "pubDate": "2026-08-03"
+    },
+    {
+      "num": "004",
+      "title": "004-divine-wedding",
+      "description": "SreeBhaktiVani Shiva Puranam Telugu devotional narration. Episode 004.",
+      "file": "episodes/004-divine-wedding.mp3",
+      "duration": 613.992,
+      "bytes": 7368340,
+      "pubDate": "2026-08-04"
+    },
+    {
+      "num": "005",
+      "title": "005-kartikeya",
+      "description": "SreeBhaktiVani Shiva Puranam Telugu devotional narration. Episode 005.",
+      "file": "episodes/005-kartikeya.mp3",
+      "duration": 636.888,
+      "bytes": 7643092,
+      "pubDate": "2026-08-05"
+    },
+    {
+      "num": "006",
+      "title": "006-ganesha-origin",
+      "description": "SreeBhaktiVani Shiva Puranam Telugu devotional narration. Episode 006.",
+      "file": "episodes/006-ganesha-origin.mp3",
+      "duration": 577.776,
+      "bytes": 6933748,
+      "pubDate": "2026-08-06"
+    },
+    {
+      "num": "007",
+      "title": "007-neelakantha",
+      "description": "SreeBhaktiVani Shiva Puranam Telugu devotional narration. Episode 007.",
+      "file": "episodes/007-neelakantha.mp3",
+      "duration": 593.016,
+      "bytes": 7116628,
+      "pubDate": "2026-08-07"
+    },
+    {
+      "num": "008",
+      "title": "008-ganga-descent",
+      "description": "SreeBhaktiVani Shiva Puranam Telugu devotional narration. Episode 008.",
+      "file": "episodes/008-ganga-descent.mp3",
+      "duration": 630.216,
+      "bytes": 7563028,
+      "pubDate": "2026-08-08"
+    },
+    {
+      "num": "009",
+      "title": "009-markandeya",
+      "description": "SreeBhaktiVani Shiva Puranam Telugu devotional narration. Episode 009.",
+      "file": "episodes/009-markandeya.mp3",
+      "duration": 630.048,
+      "bytes": 7561012,
+      "pubDate": "2026-08-09"
+    },
+    {
+      "num": "010",
+      "title": "010-tripura",
+      "description": "SreeBhaktiVani Shiva Puranam Telugu devotional narration. Episode 010.",
+      "file": "episodes/010-tripura.mp3",
+      "duration": 622.224,
+      "bytes": 7467124,
+      "pubDate": "2026-08-10"
+    },
+    {
+      "num": "011",
+      "title": "011-ardhanarishvara",
+      "description": "SreeBhaktiVani Shiva Puranam Telugu devotional narration. Episode 011.",
+      "file": "episodes/011-ardhanarishvara.mp3",
+      "duration": 629.232,
+      "bytes": 7551220,
+      "pubDate": "2026-08-11"
+    },
+    {
+      "num": "012",
+      "title": "012-jyotirlingas",
+      "description": "SreeBhaktiVani Shiva Puranam Telugu devotional narration. Episode 012.",
+      "file": "episodes/012-jyotirlingas.mp3",
+      "duration": 631.536,
+      "bytes": 7578868,
+      "pubDate": "2026-08-12"
+    },
+    {
+      "num": "013",
+      "title": "SP-013: Nandi",
+      "description": "నందీశ్వరుని జననం, మృత్యుజయం, గణాధిపత్యం",
+      "file": "episodes/013-nandi.mp3",
+      "duration": 635.928,
+      "bytes": 7631572,
+      "pubDate": "2026-08-13"
+    },
+    {
+      "num": "014",
+      "title": "SP-014: Kalabhairava",
+      "description": "కాలభైరవుని ఆవిర్భావం మరియు కాశీ క్షేత్రపాలకత్వం",
+      "file": "episodes/014-kalabhairava.mp3",
+      "duration": 562.92,
+      "bytes": 6755476,
+      "pubDate": "2026-08-14"
+    },
+    {
+      "num": "015",
+      "title": "SP-015: Upamanyu",
+      "description": "ఉపమన్యుని పాల కోరిక నుంచి శివదర్శనం వరకు",
+      "file": "episodes/015-upamanyu.mp3",
+      "duration": 638.64,
+      "bytes": 7664116,
+      "pubDate": "2026-08-15"
+    },
+    {
+      "num": "016",
+      "title": "SP-016: Kirata Arjuna",
+      "description": "కిరాత రూపంలో శివుడు అర్జునుణ్ని పరీక్షించిన కథ",
+      "file": "episodes/016-kirata-arjuna.mp3",
+      "duration": 715.272,
+      "bytes": 8583700,
+      "pubDate": "2026-08-16"
+    },
+    {
+      "num": "017",
+      "title": "SP-017: Jalandhara",
+      "description": "జలంధరుని జననం, గర్వం, శివునితో యుద్ధం",
+      "file": "episodes/017-jalandhara.mp3",
+      "duration": 666.576,
+      "bytes": 7999348,
+      "pubDate": "2026-08-16"
+    },
+    {
+      "num": "018",
+      "title": "SP-018: Andhaka",
+      "description": "అంధకుని పతనం నుంచి గణనాయకత్వం వరకు",
+      "file": "episodes/018-andhaka.mp3",
+      "duration": 658.44,
+      "bytes": 7901716,
+      "pubDate": "2026-08-16"
+    }
+  ]
+}
